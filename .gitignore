@@ -1,0 +1,41 @@
+# WordPress core
+# wp-admin and wp-includes are part of WordPress core and can be regenerated
+# via a fresh install. Tracked only if you keep them in version control.
+wp-admin/
+wp-includes/
+
+# WordPress config
+wp-config.php
+wp-config-sample.php
+
+# Local config / environment
+local-xdebuginfo.php
+
+# Uploads
+wp-content/uploads/
+wp-content/wpvivid_uploads/
+
+# Plugins and themes are usually tracked; uncomment to exclude
+# wp-content/plugins/
+# wp-content/themes/
+
+# Backups (WPvivid)
+wp-content/wpvividbackups/
+wp-content/wpvivid_staging/
+
+# Runtime / cache
+wp-content/upgrade/
+wp-content/cache/
+wp-content/debug.log
+
+# Environment / secrets
+.env
+.env.local
+.env.*.local
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
